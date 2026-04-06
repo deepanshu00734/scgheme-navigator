@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+numpy
+sentence-transformers
+deep-translator
+langdetect
+faiss-cpu
+

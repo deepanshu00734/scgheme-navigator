@@ -1,0 +1,18 @@
+{
+  "total_schemes": 455,
+  "total_queries": 15,
+  "rag_metrics": {
+    "mrr": 0.9667,
+    "precision_at_3": 0.7778,
+    "precision_at_5": 0.4667,
+    "recall_at_5": 0.9778
+  },
+  "baseline_metrics": {
+    "mrr": 0.4989,
+    "precision_at_3": 0.2222
+  },
+  "improvement": {
+    "mrr_percent": 93.8,
+    "p3_percent": 250.0
+  }
+}
